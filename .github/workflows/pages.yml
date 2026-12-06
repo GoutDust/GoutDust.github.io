@@ -21,13 +21,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Refresh result tables and validate local links
+      - name: Refresh primary result and package analysis code
         run: python scripts/build_site.py
       - name: Prepare public website
         run: |
           mkdir -p _site
           cp index.html .nojekyll _site/
-          cp -r assets results _site/
+          cp -r assets downloads _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
