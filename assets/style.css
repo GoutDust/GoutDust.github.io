@@ -3,3 +3,7 @@
 
 /* Let grid children shrink while long commands scroll inside their own blocks. */
 .hero-inner>*,.abstract-layout>*,.reproduce-layout>*,.result-grid>*{min-width:0}.code-block{max-width:100%}.detail-content a{overflow-wrap:anywhere}
+
+/* Accommodate English labels at both desktop and mobile widths. */
+@media(min-width:701px){.abstract-body>div{grid-template-columns:108px minmax(0,1fr)}}
+.card-heading{flex-wrap:wrap}.hero-actions{flex-wrap:wrap}.hero-tags{flex-wrap:wrap;row-gap:8px}.tabs{gap:clamp(12px,3vw,35px)}.tabs button{font-size:14px;min-width:0}.finding-top{gap:12px}.stats>div{min-width:0}.stats>div>span{display:block}.text-link{white-space:normal}

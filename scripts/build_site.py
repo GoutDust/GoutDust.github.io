@@ -35,8 +35,8 @@ def tr(values, highlight=False):
     return f'<tr{attributes}>{cells}</tr>'
 
 
-labels = {'organic_dust': '有机粉尘', 'mineral_dust': '矿物粉尘',
-          'diesel_exhaust': '职业废气', 'other_fumes': '其他气体、蒸气或烟雾'}
+labels = {'organic_dust': 'Organic dust', 'mineral_dust': 'Mineral dust',
+          'diesel_exhaust': 'Occupational exhaust fumes', 'other_fumes': 'Other gases, vapors, or fumes'}
 rows = read('step3_four_exposure_models_domain.csv')
 rows.sort(key=lambda row: list(labels).index(row['exposure']))
 exposure = '\n'.join(tr([labels[row['exposure']], f"{int(row['N']):,}", ci(row),
@@ -44,19 +44,19 @@ exposure = '\n'.join(tr([labels[row['exposure']], f"{int(row['N']):,}", ci(row),
                         row['exposure'] == 'organic_dust') for row in rows)
 
 primary = read('step2_primary_model_domain.csv')[0]
-sensitivity_specs = [('主模型', primary)]
+sensitivity_specs = [('Primary model', primary)]
 for filename, translations in [
-    ('step7_sensitivity_models_domain.csv', ['加调饮酒史', '加调饮酒史与血清肌酐']),
-    ('step13_occupation_sensitivity_domain.csv', ['同样本核心模型（职业）', '加调最长任职职业']),
-    ('step13_industry_sensitivity_domain.csv', ['同样本核心模型（行业）', '加调最长任职行业代理变量']),
-    ('step13_joint_model_same_sample_comparison_domain.csv', ['同样本核心模型（联合完整样本）', '四类暴露相互调整'])]:
+    ('step7_sensitivity_models_domain.csv', ['Additionally adjusted for alcohol history', 'Additionally adjusted for alcohol history and serum creatinine']),
+    ('step13_occupation_sensitivity_domain.csv', ['Core model, same occupation-complete sample', 'Additionally adjusted for longest-held occupation']),
+    ('step13_industry_sensitivity_domain.csv', ['Core model, same industry-complete sample', 'Additionally adjusted for longest-held industry proxy']),
+    ('step13_joint_model_same_sample_comparison_domain.csv', ['Core model, same joint-complete sample', 'Mutually adjusted for all four exposures'])]:
     sensitivity_specs.extend(zip(translations, read(filename)))
 sensitivity = '\n'.join(tr([label, f"{int(row['N']):,}", ci(row), pvalue(row['p_value'])])
                         for label, row in sensitivity_specs)
 duration = []
-for label, row in zip(['从未暴露（参照）', '<5 年', '5–9 年', '≥10 年'],
+for label, row in zip(['Never exposed (reference)', '<5 years', '5–9 years', '≥10 years'],
                       read('step8_corrected_domain_duration_categories.csv')):
-    duration.append(tr([label, '1.00（参照）' if row['CI_lower'] == 'NA' else ci(row),
+    duration.append(tr([label, '1.00 (reference)' if row['CI_lower'] == 'NA' else ci(row),
                         '—' if row['p_value'] == 'NA' else pvalue(row['p_value'])]))
 
 page = (ROOT / 'index.html').read_text(encoding='utf-8')

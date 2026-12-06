@@ -28,16 +28,16 @@ document.querySelectorAll('.copy').forEach(button => {
     const status = document.getElementById('copy-status');
     try {
       await navigator.clipboard.writeText(code);
-      button.textContent = '已复制';
-      status.textContent = '命令已复制到剪贴板。';
-      setTimeout(() => { button.textContent = '复制'; }, 2000);
+      button.textContent = 'Copied';
+      status.textContent = 'Commands copied to clipboard.';
+      setTimeout(() => { button.textContent = 'Copy'; }, 2000);
     } catch {
       const range = document.createRange();
       range.selectNodeContents(button.parentElement.querySelector('code'));
       const selection = window.getSelection();
       selection.removeAllRanges();
       selection.addRange(range);
-      status.textContent = '已选中命令，请按 Ctrl+C（Mac 使用 Command+C）复制。';
+      status.textContent = 'Commands selected. Press Ctrl+C (Command+C on Mac) to copy.';
     }
   });
 });
