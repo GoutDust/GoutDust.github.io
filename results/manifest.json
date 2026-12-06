@@ -1,13 +1,13 @@
 [
   {
     "file": "figure1_flowchart.pdf",
-    "bytes": 4733,
-    "sha256": "b1b2ab4627c771c34067c69903e2c23dc7bde7cc40cf99aff4c80fc3cd9f4bf5"
+    "bytes": 4529,
+    "sha256": "2aede8fcfe611e1974f94b6620bd240dddecd44a835daa6576651119a07611bc"
   },
   {
     "file": "figure1_flowchart.png",
-    "bytes": 58174,
-    "sha256": "675fb7945161e222abe90368b3e7002ca0196db217890a37b346d37bbdaccde3"
+    "bytes": 57232,
+    "sha256": "9a17fbe9f089491b46c23c72bf9c9e7d5c6b1c5d613d35cc2d93fdb8f9baa5e9"
   },
   {
     "file": "figure2_exposure_forest.pdf",

@@ -6,6 +6,11 @@ Project website: https://goutdust.github.io/
 
 Repository: https://github.com/GoutDust/GoutDust.github.io
 
+Current code release: [v1.0.1](https://github.com/GoutDust/GoutDust.github.io/tree/v1.0.1).
+This patch removes a clipped in-image title from Figure 1, improves label margins,
+and connects the exclusion branches to the main flow. Sample counts and statistical
+results are unchanged. The original v1.0.0 tag remains available.
+
 ## Reproduce the analysis
 
 The code archive contains all R analysis scripts, the workflow entry point, the NHANES downloader, and this README. Extract the archive and open a terminal in the extracted project directory. Alternatively, clone the repository.

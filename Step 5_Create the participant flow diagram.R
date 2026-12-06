@@ -1,7 +1,17 @@
 # Step 5: Create the participant flow diagram
+# Figure contract: trace the primary sample from 30,442 to 13,798 participants.
+# One flow diagram; counts are unweighted and exclusions are adjacent differences.
+# Export matching 8 x 8 inch PNG/PDF files. The manuscript legend supplies the
+# figure title, so no title is drawn outside the plotting area.
+
+if (!exists("results_dir")) results_dir <- "results"
 
 if (!exists("flow_counts")) {
-  stop("Run Step 1 first so that flow_counts is available.")
+  flow_file <- file.path(results_dir, "step1_flow_counts.csv")
+  if (!file.exists(flow_file)) {
+    stop("Run Step 1 first to create results/step1_flow_counts.csv.")
+  }
+  flow_counts <- read.csv(flow_file, stringsAsFactors = FALSE)
 }
 
 flow_counts <- flow_counts[order(match(
@@ -17,7 +27,8 @@ flow_counts <- flow_counts[order(match(
 
 n <- flow_counts$n
 
-if (length(n) != 5 || any(diff(n) > 0)) {
+if (length(n) != 5 || anyNA(n) || any(!is.finite(n)) ||
+    any(n < 0) || any(n != floor(n)) || any(diff(n) > 0)) {
   stop("The flow_counts object does not have the expected five sequential counts.")
 }
 
@@ -39,7 +50,11 @@ exclusion_labels <- c(
 draw_flowchart <- function() {
   par(mar = c(0, 0, 0, 0), family = "sans")
   plot.new()
-  plot.window(xlim = c(0, 12), ylim = c(0, 12))
+  # Explicit plot bounds leave safe space around every label and box.
+  plot.window(
+    xlim = c(0, 12.8), ylim = c(0.7, 11.5),
+    xaxs = "i", yaxs = "i"
+  )
 
   centers <- c(10.5, 8.3, 6.1, 3.9, 1.7)
   box_left <- 0.8
@@ -80,7 +95,7 @@ draw_flowchart <- function() {
     mid_y <- (centers[i] + centers[i + 1]) / 2
 
     segments(
-      x0 = box_right,
+      x0 = 4,
       y0 = mid_y,
       x1 = 7.8,
       y1 = mid_y,
@@ -96,11 +111,8 @@ draw_flowchart <- function() {
     )
   }
 
-  title(
-    main = "Participant selection",
-    cex.main = 1.3,
-    font.main = 2
-  )
+  # Deliberately omit an in-image title. A title() call with zero top margin
+  # previously placed "Participant selection" partly outside the device.
 }
 
 png(

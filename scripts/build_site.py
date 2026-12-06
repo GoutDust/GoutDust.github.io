@@ -1,5 +1,7 @@
 """Refresh the primary finding, package analysis code, and check site links."""
 import csv
+import hashlib
+import json
 import re
 import zipfile
 from pathlib import Path
@@ -23,12 +25,28 @@ for marker, value in values.items():
         raise ValueError(f'Missing result marker: {marker}')
 page_path.write_text(page, encoding='utf-8')
 
+# Keep the repository's output checksums current when a figure is regenerated.
+manifest = []
+for path in sorted((ROOT / 'results').iterdir()):
+    if path.suffix in ('.csv', '.png', '.pdf', '.txt'):
+        manifest.append({'file': path.name, 'bytes': path.stat().st_size,
+                         'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
+(ROOT / 'results/manifest.json').write_text(
+    json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
 archive_dir = ROOT / 'downloads'
 archive_dir.mkdir(exist_ok=True)
 files = sorted(ROOT.glob('*.R')) + [ROOT / 'scripts/download_data.R', ROOT / 'README.md']
 with zipfile.ZipFile(archive_dir / 'GoutDust-analysis-code.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
     for path in files:
         archive.write(path, Path('GoutDust-analysis-code') / path.relative_to(ROOT))
+
+# Verify that the downloadable archive contains the current plotting source.
+with zipfile.ZipFile(archive_dir / 'GoutDust-analysis-code.zip') as archive:
+    flow_script = ROOT / 'Step 5_Create the participant flow diagram.R'
+    archived = archive.read('GoutDust-analysis-code/' + flow_script.name)
+    if archived != flow_script.read_bytes():
+        raise ValueError('The downloadable Figure 1 script is out of date.')
 
 ids = set(re.findall(r'\bid="([^"]+)"', page))
 for url in re.findall(r'(?:href|src)="([^"]+)"', page):
