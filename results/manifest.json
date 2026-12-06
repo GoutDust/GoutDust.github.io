@@ -1,0 +1,117 @@
+[
+  {
+    "file": "figure1_flowchart.pdf",
+    "bytes": 4733,
+    "sha256": "b1b2ab4627c771c34067c69903e2c23dc7bde7cc40cf99aff4c80fc3cd9f4bf5"
+  },
+  {
+    "file": "figure1_flowchart.png",
+    "bytes": 58174,
+    "sha256": "675fb7945161e222abe90368b3e7002ca0196db217890a37b346d37bbdaccde3"
+  },
+  {
+    "file": "figure2_exposure_forest.pdf",
+    "bytes": 4644,
+    "sha256": "382ee3a1721f7fa1fefede3b22f237941da90f6d17fa00f179d9122fabb3289f"
+  },
+  {
+    "file": "figure2_exposure_forest.png",
+    "bytes": 131619,
+    "sha256": "34dae21bb03292e618af8b183b85c4654fec0f49b4c4b62a46004f8c65430b86"
+  },
+  {
+    "file": "session_info.txt",
+    "bytes": 1260,
+    "sha256": "6699a78ef39acd80e990d7a3ebc8b33c4676fed977e157f3aeebace31bbda49a"
+  },
+  {
+    "file": "step10_table2_exposure_models_domain.csv",
+    "bytes": 447,
+    "sha256": "a2e2cc611cabb2e82167b6f50fe110f4cfdf4b68f90ebb8eabb237afa8c5e85b"
+  },
+  {
+    "file": "step11_table3_sensitivity_models_domain.csv",
+    "bytes": 266,
+    "sha256": "3b6c88222eb7d4b18498f6af613c72042d0b99226d7a02201d47ec418c73cd9b"
+  },
+  {
+    "file": "step12_table_s1_duration_domain.csv",
+    "bytes": 332,
+    "sha256": "838f7a3f0cf2fc941acfc597880ec34f4b7c4bee77975797a2c522c93671a01b"
+  },
+  {
+    "file": "step13_industry_sensitivity_domain.csv",
+    "bytes": 323,
+    "sha256": "74ae97ac7bb2f985e879a9b2a02a3b7d2157b6e3ce6093b458022bfc1e49954d"
+  },
+  {
+    "file": "step13_joint_exposure_model_domain.csv",
+    "bytes": 458,
+    "sha256": "c984b6a1807e97a8b1b97e6d993b4e0c109571dc267a6e6b8283f4118f0ff6b0"
+  },
+  {
+    "file": "step13_joint_model_same_sample_comparison_domain.csv",
+    "bytes": 298,
+    "sha256": "2861058f2b81801c4fddf8aa1b30d338acec22d4f677af9ceffe9d9b11a60e80"
+  },
+  {
+    "file": "step13_occupation_sensitivity_domain.csv",
+    "bytes": 316,
+    "sha256": "ff29580013a1e02a743fbf67917bd62e9fea1ee184bd788ed66ac4461ac7cd61"
+  },
+  {
+    "file": "step1_exposure_counts.csv",
+    "bytes": 69,
+    "sha256": "373775fcd52f7921eb15858145769d8c0c2ffd3ff524e35277e10abe10393ac8"
+  },
+  {
+    "file": "step1_flow_counts.csv",
+    "bytes": 182,
+    "sha256": "a017a16394359b428ecd54791faea6a27e3ba4cb0fbcef5b16b027b3518c89e0"
+  },
+  {
+    "file": "step2_primary_model_domain.csv",
+    "bytes": 188,
+    "sha256": "87cbf6edc39a9bb7fcda0b3bdac33a03a29f5906de9bdf69adacf991e6c967f7"
+  },
+  {
+    "file": "step3_four_exposure_models_domain.csv",
+    "bytes": 611,
+    "sha256": "1ba7224fa404da89e9d75a9d4f48da2b2c2a2cbb4153c425515d8a6a26a39a79"
+  },
+  {
+    "file": "step3_sensitivity_without_organic_completeness_requirement.csv",
+    "bytes": 861,
+    "sha256": "c50e7e06281083a71b773ca116db5f4928cc0dc103c0776a7867e70df323bdde"
+  },
+  {
+    "file": "step4_prevalence_estimates_domain.csv",
+    "bytes": 464,
+    "sha256": "1cecb9a0da8e768b0fb3ee31645729adbe04b060035917d54939b970b2b219c0"
+  },
+  {
+    "file": "step7_sensitivity_models_domain.csv",
+    "bytes": 312,
+    "sha256": "5af91910e5ea609900e181167c293e26a2217669e4eaef2095e4a6a247e0db92"
+  },
+  {
+    "file": "step8_corrected_domain_duration_categories.csv",
+    "bytes": 346,
+    "sha256": "e1e254a85c923a30ae888fcde6d64af1705644e5fb4bf9c4cf65d796bfb7b091"
+  },
+  {
+    "file": "step8_corrected_domain_duration_continuous_exposed_only.csv",
+    "bytes": 157,
+    "sha256": "b6e95a3f105e7d75617354eb075b05b73793eb24b19beecef2908b6def71b34b"
+  },
+  {
+    "file": "step8_corrected_domain_duration_counts.csv",
+    "bytes": 240,
+    "sha256": "c898b963f0c99de16e17bc2f38739ed463855210532ac3cd359dd6f7ab7a11de"
+  },
+  {
+    "file": "step9_table1_weighted_domain.csv",
+    "bytes": 1326,
+    "sha256": "5e271e9f384feff3e301522bd11f92af9f514d7be2dd0839361bfcfb486e1c5e"
+  }
+]

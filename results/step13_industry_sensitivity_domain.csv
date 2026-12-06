@@ -1,0 +1,3 @@
+"model","N","gout_cases","adjusted_OR","CI_lower","CI_upper","p_value"
+"Core model, same sample: longest industry proxy",13747,571,1.41713647564846,1.13109519072385,1.77551439267294,0.00343086506880168
+"Adjusted for longest industry proxy",13747,571,1.44972263940829,1.11531232852294,1.8844010574117,0.00886922126555914

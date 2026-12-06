@@ -1,0 +1,3 @@
+"model","N","gout_cases","adjusted_OR","CI_lower","CI_upper","p_value"
+"Add alcohol consumption history",12519,538,1.42617633789437,1.12888818589094,1.80175412604263,0.00401544829122012
+"Add alcohol history and serum creatinine",11899,507,1.41696136641497,1.1014927480104,1.82278051084693,0.00815506997189759

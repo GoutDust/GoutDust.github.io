@@ -1,0 +1,20 @@
+"characteristic","category","unexposed_n","unexposed_weighted","exposed_n","exposed_weighted","p_value"
+"Age, years","",10740,"45.78 (SE 0.35)",3058,"44.31 (SE 0.59)",0.00340530234055747
+"Poverty income ratio","",10740,"3.11 (SE 0.05)",3058,"2.73 (SE 0.06)",2.80124013938805e-07
+"Body mass index","",10740,"28.71 (SE 0.12)",3058,"29.03 (SE 0.18)",0.113446129740584
+"Sex","Male",4849,"44.0%",2065,"67.7%",1.25854529132013e-20
+"","Female",5891,"56.0%",993,"32.3%",NA
+"Race and ethnicity","Mexican American",1507,"7.3%",550,"9.8%",4.94906589025563e-07
+"","Other Hispanic",1152,"5.5%",235,"4.2%",NA
+"","Non-Hispanic White",4578,"68.1%",1540,"72.2%",NA
+"","Non-Hispanic Black",2522,"12.0%",550,"8.7%",NA
+"","Other race",981,"7.1%",183,"5.1%",NA
+"Education","Less than 9th grade",908,"4.4%",423,"7.3%",1.50999776243546e-22
+"","9th-11th grade",1579,"10.9%",538,"14.3%",NA
+"","High school graduate",2388,"21.1%",791,"27.0%",NA
+"","Some college or associate degree",3147,"30.6%",868,"32.7%",NA
+"","College graduate or above",2718,"33.1%",438,"18.7%",NA
+"Ever smoked at least 100 cigarettes","No",6041,"56.8%",1351,"45.8%",1.67235449498605e-10
+"","Yes",4699,"43.2%",1707,"54.2%",NA
+"Self-reported physician-diagnosed gout","No gout",10346,"97.0%",2880,"95.3%",0.000125060933343602
+"","Gout",394,"3.0%",178,"4.7%",NA

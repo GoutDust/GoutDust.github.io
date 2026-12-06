@@ -1,0 +1,5 @@
+"Exposure duration","Participants","Gout cases","Unweighted gout prevalence","Adjusted OR (95% CI)","P value"
+"Never exposed",10740,394,"3.7%","1.00 (Reference)","-"
+"<5 years",1276,46,"3.6%","1.50 (1.04-2.16)","0.031"
+"5-9 years",525,30,"5.7%","2.05 (1.21-3.45)","0.009"
+"10+ years",1247,102,"8.2%","1.23 (0.90-1.67)","0.185"

@@ -1,0 +1,5 @@
+"Exposure","N","Gout cases","Exposed participants","Gout cases among exposed","Adjusted OR (95% CI)","P value","Holm-adjusted P value"
+"Mineral dust",13769,571,4378,253,"1.23 (0.97-1.54)","0.080","0.241"
+"Organic dust",13798,572,3058,178,"1.42 (1.13-1.77)","0.003","0.013"
+"Occupational exhaust fumes",13797,572,3460,221,"1.18 (0.96-1.45)","0.122","0.243"
+"Other gases, vapors, or fumes",13796,572,4402,232,"1.24 (0.92-1.69)","0.158","0.243"

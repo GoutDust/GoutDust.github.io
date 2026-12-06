@@ -1,0 +1,8 @@
+data/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+__pycache__/
+.preview/
+analysis_run.log

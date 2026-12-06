@@ -1,0 +1,4 @@
+"Model","N","Gout cases","Adjusted OR (95% CI)","P value"
+"Primary model",13798,572,"1.42 (1.13-1.77)","0.003"
+"Add alcohol consumption history",12519,538,"1.43 (1.13-1.80)","0.004"
+"Add alcohol history and serum creatinine",11899,507,"1.42 (1.10-1.82)","0.008"
